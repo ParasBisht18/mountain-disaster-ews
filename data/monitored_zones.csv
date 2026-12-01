@@ -1,0 +1,13 @@
+zone_id,zone_name,district,lat,lon,elevation_m,slope_deg,land_use,historical_disasters
+Z01,Joshimath Corridor,Chamoli,30.5506,79.5660,1875,38,Urban_Slope,14
+Z02,Rudraprayag Confluence,Rudraprayag,30.2844,78.9811,895,34,River_Valley,19
+Z03,Karnaprayag Highway,Chamoli,30.2580,79.2185,1450,41,Highway_Cut,16
+Z04,Kedarnath Valley,Rudraprayag,30.7346,79.0669,3583,44,Alpine_Glacial,22
+Z05,Badrinath NH-7,Chamoli,30.7433,79.4938,3133,39,Highway_Cut,15
+Z06,Uttarkashi Bhagirathi,Uttarkashi,30.7268,78.4354,1158,36,River_Valley,18
+Z07,Dharchula Kali Basin,Pithoragarh,29.8453,80.5414,940,42,Forest_Slope,17
+Z08,Munsiyari Ridge,Pithoragarh,30.0668,80.2374,2200,37,Terraced_Agri,11
+Z09,Nainital Balia Nala,Nainital,29.3803,79.4636,2084,35,Urban_Slope,13
+Z10,Bhimtal-Kathgodam Road,Nainital,29.3461,79.5519,1370,31,Highway_Cut,9
+Z11,Tehri Reservoir Rim,Tehri Garhwal,30.3753,78.4337,1750,33,Reservoir_Slope,12
+Z12,Pauri Srinagar Belt,Pauri Garhwal,30.2224,78.7834,560,29,River_Valley,10
